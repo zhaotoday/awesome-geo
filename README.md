@@ -10,6 +10,7 @@
 | [针对 Google 搜索中的生成式 AI 功能优化网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn) | | Google 官方说明，讲如何让网站内容有机会出现在 AI 摘要、AI 模式等生成式搜索结果中。 |
 | [AI搜索入门手册](https://xiaobai.academy/free-ai-search-ebook/) | | 小白新势学院的免费手册，讲 GEO，以及如何让 ChatGPT 等 AI 搜索提到品牌。 |
 | [GEOLab](https://github.com/yaojingang/GEOLab) | 812 | GEO 研究资料仓库，整理论文、数据集、实验报告和白皮书，包含国内 AI 引用数据。 |
+| [cn-geo-citation-dataset](https://github.com/WENDAOstudy/cn-geo-citation-dataset) | 177 | 中文生成式搜索的结构化引用语料，约 21.4 万条记录、12 个平台端口，按提问意图、行业和时间敏感度等维度整理成 JSONL。 |
 | [AI-SEO-GEO-Guide](https://github.com/Oden-a11y/AI-SEO-GEO-Guide) | 35 | 开源知识库，说明 AI 如何改变 SEO，以及生成式搜索下的 GEO 概念、策略和内容优化。 |
 | [geo-book](https://github.com/JingHao-Leon/geo-book) | 7 | 六大国产 AI 引擎实测写成的 GEO 中文实战手册。 |
 | [GEO 白皮书 2025](https://github.com/kingogie88/generative-engine-optimization-2025) | 6 | 生成式引擎优化白皮书，讨论从 SEO 转向 GEO 的做法、行业场景、衡量指标和后续判断。 |
@@ -65,6 +66,7 @@
 | [geolook](https://github.com/aigclink/geolook) | 835 | 开源端到端 GEO 实现，覆盖现状分析、诊断、策略、工单、执行与验证。 |
 | [GEORank](https://github.com/yaojingang/GEORank) | 549 | 开源 GEO 排名与生成式引擎优化平台。 |
 | [deepseek-geo](https://github.com/DeepSeekGEO/deepseek-geo) | 132 | 超算 GEO 品牌监控与优化管理平台，覆盖 AI 搜索曝光监测、违规检测、内容生成和多平台发布。 |
+| [geo-console](https://github.com/honestTai/geo-console) | 41 | 可自托管的 GEO 工作台，用 DeepSeek、Kimi、豆包、千问、元宝的搜索 API 采样并留存回答，再做官网审计、内容修订和同条件复测。 |
 | [gitgeo](https://github.com/xxxbozzz/gitgeo) | 34 | 面向个人 GEO 推广的工作流引擎，整合内容生成、质量检查、多平台发布与 AI 可见性探测。 |
 | [geo-saa](https://github.com/wch887292/geo-saa) | 6 | 全域 GEO 平台，覆盖品牌诊断、知识库、AI 内容创作、多渠道分发和数据监测。 |
 | [Auto_GEO](https://github.com/aAAaqwq/Auto_GEO) | 5 | GEO 自动化平台，覆盖文章生成、40 多个平台发布，以及豆包、千问、DeepSeek 等 AI 搜索的收录检测与报表。 |
@@ -94,6 +96,7 @@
 | [GEOFlow](https://github.com/yaojingang/GEOFlow) | 4222 | GEO 内容工程与多站点分发平台，提供 AI 质检、托管站点和浏览器辅助发布等能力。 |
 | [cose](https://github.com/doocs/cose) | 782 | 配合 doocs/md 的浏览器扩展，一键把文章同步到微信公众号、知乎、头条、掘金、CSDN 等平台，并可用 MCP 交给 AI 同步。 |
 | [geo-ai-agent](https://github.com/brightdata/geo-ai-agent) | 170 | CrewAI 网页审计流程，抓取页面、对照相关搜索和 Google AI Overviews，并输出页面级 GEO 优化建议。 |
+| [ai-content-forge](https://github.com/TD-yios/ai-content-forge) | 10 | 一条命令部署的 GEO / SEO 内容系统，按关键词生成文章，并分发到 20 多个内容平台，也可发到自建站。 |
 | [ai-auto-publisher](https://github.com/yupeng0512/ai-auto-publisher) | 5 | 多平台内容发布中间件，提供 REST / MCP 接口、任务状态管理、去重重试及 API / Playwright 适配器。 |
 | [multi-publisher](https://github.com/xwh5/multi-publisher) | 1 | 命令行把 Markdown 发到微信公众号、头条号、知乎、掘金等平台，支持浏览器登录、渲染主题和草稿箱。 |
 
@@ -116,6 +119,7 @@
 | [yao-geo-skills](https://github.com/yaojingang/yao-geo-skills) | 938 | GEO 工作流 Skill 合集，覆盖战略诊断、页面技术、内容生产、知识资产、监测归因和拓词。 |
 | [unifapi-agent/agents](https://github.com/unifapi-agent/agents) | 624 | 开源营销代理插件，覆盖 SEO 审计、GEO 可见度、本地 SEO、社媒聆听和竞品情报。 |
 | [Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master) | 604 | 零依赖的 SEO / GEO 审计 CLI 与 Agent Skill，检查 robots、站点地图、规范链接、结构化数据和 AI 爬虫并给出修复。 |
+| [article2media](https://github.com/threerocks/article2media) | 594 | Claude Code / Codex 内容改编 Skill，把文章或抖音、B 站、YouTube 做成小红书图文、杂志长图、公众号排版，以及带本地配音和逐字字幕的竖屏口播短视频。 |
 | [recomby-geo](https://github.com/ViryaZheng/recomby-geo) | 459 | GEO 方向的 AI 员工开源方案，包含 GEO Skills，以及配套的代理和办公 CLI 清单。 |
 | [geo-doctor](https://github.com/Fangx-AI/geo-doctor) | 301 | 中英双语 GEO 助手 Skill，覆盖品牌问诊、可见度检查、事实资料整理、内容优化与复查。 |
 | [seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | 259 | SEO / GEO Agent Skills 指引仓库，现行技能位于 aaron-marketing-skills，本仓库保留 v9.9.12 独立技能线。 |
