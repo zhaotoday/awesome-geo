@@ -97,6 +97,12 @@
 | [ai-auto-publisher](https://github.com/yupeng0512/ai-auto-publisher) | 5 | 多平台内容发布中间件，提供 REST / MCP 接口、任务状态管理、去重重试及 API / Playwright 适配器。 |
 | [multi-publisher](https://github.com/xwh5/multi-publisher) | 1 | 命令行把 Markdown 发到微信公众号、头条号、知乎、掘金等平台，支持浏览器登录、渲染主题和草稿箱。 |
 
+### AIGC 检测与降重
+
+| 名&#8288;称&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp; | ★ | 说明 |
+| :--- | :--- | :--- |
+| [AIGC](https://github.com/Gx664/AIGC) | 44 | 本地离线的论文 AI 率检测工具，拖入 PDF、DOCX 或 TXT 给出整篇生成占比和段落高亮，并在本机做痕迹诊断与学术语体降重。 |
+
 ### Skills
 
 | 名&#8288;称&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp; | ★ | 说明 |
