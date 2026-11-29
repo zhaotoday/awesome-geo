@@ -92,8 +92,10 @@
 | :--- | :--- | :--- |
 | [Wechatsync](https://github.com/wechatsync/Wechatsync) | 6672 | 一键把文章同步到头条、知乎、简书、掘金、CSDN、WordPress 等平台，可用于分发 GEO 文章。 |
 | [GEOFlow](https://github.com/yaojingang/GEOFlow) | 4192 | GEO 内容工程与多站点分发平台，提供 AI 质检、托管站点和浏览器辅助发布等能力。 |
+| [cose](https://github.com/doocs/cose) | 782 | 配合 doocs/md 的浏览器扩展，一键把文章同步到微信公众号、知乎、头条、掘金、CSDN 等平台，并可用 MCP 交给 AI 同步。 |
 | [geo-ai-agent](https://github.com/brightdata/geo-ai-agent) | 170 | CrewAI 网页审计流程，抓取页面、对照相关搜索和 Google AI Overviews，并输出页面级 GEO 优化建议。 |
 | [ai-auto-publisher](https://github.com/yupeng0512/ai-auto-publisher) | 5 | 多平台内容发布中间件，提供 REST / MCP 接口、任务状态管理、去重重试及 API / Playwright 适配器。 |
+| [multi-publisher](https://github.com/xwh5/multi-publisher) | 1 | 命令行把 Markdown 发到微信公众号、头条号、知乎、掘金等平台，支持浏览器登录、渲染主题和草稿箱。 |
 
 ### Skills
 
@@ -127,6 +129,7 @@
 | [seo-geo-blog-writer](https://github.com/weipanux/seo-geo-blog-writer) | 16 | Claude 技能，撰写同时服务传统搜索排名和生成式 AI 引用的博客。 |
 | [china-geo-optimizer](https://github.com/esncy/china-geo-optimizer) | 15 | 面向 Kimi、豆包、DeepSeek、文心一言、通义千问等中国 AI 引擎的 GEO 内容优化技能。 |
 | [geo-skills](https://github.com/geoly-ai/geo-skills) | 14 | 面向 OpenClaw 的 GEO 技能套件，覆盖站点审计、llms.txt、结构化数据、内容优化和报告。 |
+| [geo-automation-skills](https://github.com/w93139/geo-automation-skills) | 10 | 五个可独立安装的 Codex GEO 技能，覆盖客户诊断、关键词、写稿、平台改写，以及豆包发布前后检测。 |
 | [geo-content-optimizer](https://github.com/wangzhuo-coding/geo-content-optimizer) | 8 | GEO 内容优化智能体，围绕关键词、内容架构、权威性与改写开展优化。 |
 | [Chinese-Geo](https://github.com/qingqingpi/Chinese-Geo) | 7 | 面向国内 AI 引擎的 GEO 工具，用 CLI 和 Agent Skill 让站点被豆包、DeepSeek、文心、通义、元宝、Kimi 抓取和引用。 |
 | [doubao-geo-skills](https://github.com/hexing-ai/doubao-geo-skills) | 2 | 面向中文内容运营、本地商家和 B2B 团队的豆包 GEO 技能包，覆盖客户诊断、关键词、写稿、多平台改写和监测复盘。 |
