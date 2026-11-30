@@ -116,7 +116,7 @@
 | :--- | :--- | :--- |
 | [claude-seo](https://github.com/AgriciDaniel/claude-seo) | 33114 | Claude Code 开源 SEO 审计插件，覆盖技术 SEO、结构化数据，以及面向 AI 搜索引用的 GEO。 |
 | [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | 11906 | 以 GEO 为主的网站优化技能，面向 ChatGPT、Claude、Perplexity、Gemini 和 Google AI Overviews 的可引用性，并保留传统 SEO 基础。 |
-| [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 10684 | 免费 SEO MCP 与 GEO 技能，用 Search Console、GA4 等自有数据做关键词、排名、审计、外链和 AI 可见度分析。 |
+| [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 10723 | 免费 SEO MCP 与 GEO 技能，用 Search Console、GA4 等自有数据做关键词、排名、审计、外链和 AI 可见度分析。 |
 | [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4332 | 面向 AI Agent 的 SEO、GEO 与营销技能插件，其中 GEO / AEO 技能改善内容在 ChatGPT、Perplexity、Gemini 等 AI 搜索中的引用和可见度。 |
 | [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3212 | 营销 Agent Skills 合集，覆盖叙事、SEO / GEO、社媒、邮件、投放、达人和发布。 |
 | [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) | 1408 | 开源 GEO / AEO 审计引擎，评估 ChatGPT、Perplexity、Gemini、Claude 和 Google AI Overviews 能否抓取、理解并引用网站。 |
@@ -125,6 +125,7 @@
 | [unifapi-agent/agents](https://github.com/unifapi-agent/agents) | 624 | 开源营销代理插件，覆盖 SEO 审计、GEO 可见度、本地 SEO、社媒聆听和竞品情报。 |
 | [Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master) | 604 | 零依赖的 SEO / GEO 审计 CLI 与 Agent Skill，检查 robots、站点地图、规范链接、结构化数据和 AI 爬虫并给出修复。 |
 | [article2media](https://github.com/threerocks/article2media) | 594 | Claude Code / Codex 内容改编 Skill，把文章或抖音、B 站、YouTube 做成小红书图文、杂志长图、公众号排版，以及带本地配音和逐字字幕的竖屏口播短视频。 |
+| [qiaomu-seo](https://github.com/joeseesun/qiaomu-seo) | 483 | 乔木 SEO，覆盖审计、诊断、研究、规划、落地、实验和验证，面向 Google、Bing 和 AI 搜索，并包含技术 SEO。 |
 | [recomby-geo](https://github.com/ViryaZheng/recomby-geo) | 459 | GEO 方向的 AI 员工开源方案，包含 GEO Skills，以及配套的代理和办公 CLI 清单。 |
 | [geo-doctor](https://github.com/Fangx-AI/geo-doctor) | 301 | 中英双语 GEO 助手 Skill，覆盖品牌问诊、可见度检查、事实资料整理、内容优化与复查。 |
 | [seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | 259 | SEO / GEO Agent Skills 指引仓库，现行技能位于 aaron-marketing-skills，本仓库保留 v9.9.12 独立技能线。 |
@@ -158,6 +159,7 @@
 | [awesome-seo](https://github.com/i365dev/awesome-seo) | 2881 | SEO、GEO 与 AI 搜索资源精选，覆盖技术 SEO、智能体可发现性、分析与流量变现。 |
 | [awesome-generative-engine-optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) | 543 | GEO 资料合集，汇总生成式引擎优化的指南、工具和研究，用来提高品牌在 AI 搜索中的可见度。 |
 | [luka2chat/awesome-geo](https://github.com/luka2chat/awesome-geo) | 133 | GEO 资源清单，汇总面向 AI 搜索的内容优化资料、工具与相关资源。 |
+| [awesome-aeo-seo](https://github.com/discoveredlabs/awesome-aeo-seo) | 128 | AEO 与 SEO 资料精选，汇总研究、工具和落地指南，面向同时做传统搜索和答案引擎的工程师与增长团队。 |
 | [awesome-seo-geo-skills](https://github.com/UnderleveledBuilder/awesome-seo-geo-skills) | 62 | SEO 与 GEO 技能包精选，覆盖关键词、内容、技术审计，以及让主流 AI 搜索引用内容的技能。 |
 | [awesome-geo-cn](https://github.com/LLM-X-Factorer/awesome-geo-cn) | 48 | 中文 GEO 资源列表，覆盖豆包、元宝、千问、文心、Kimi、DeepSeek 等中文 AI 搜索生态。 |
 | [tentenco/awesome-geo](https://github.com/tentenco/awesome-geo) | 35 | GEO 与 AI SEO 资料合集，汇总让品牌被 ChatGPT、Gemini 等 AI 发现的方法与资源。 |
