@@ -94,6 +94,7 @@
 | :--- | :--- | :--- |
 | [Wechatsync](https://github.com/wechatsync/Wechatsync) | 6685 | 一键把文章同步到头条、知乎、简书、掘金、CSDN、WordPress 等平台，可用于分发 GEO 文章。 |
 | [GEOFlow](https://github.com/yaojingang/GEOFlow) | 4222 | GEO 内容工程与多站点分发平台，提供 AI 质检、托管站点和浏览器辅助发布等能力。 |
+| [xhs-visual-director-skill](https://github.com/ziguishian/xhs-visual-director-skill) | 1614 | 规划小红书图文的 Agent Skill，先判断内容任务并选定视觉风格，再输出逐页视觉方案、生图提示词、发布文案和自检清单。 |
 | [cose](https://github.com/doocs/cose) | 782 | 配合 doocs/md 的浏览器扩展，一键把文章同步到微信公众号、知乎、头条、掘金、CSDN 等平台，并可用 MCP 交给 AI 同步。 |
 | [geo-ai-agent](https://github.com/brightdata/geo-ai-agent) | 170 | CrewAI 网页审计流程，抓取页面、对照相关搜索和 Google AI Overviews，并输出页面级 GEO 优化建议。 |
 | [ai-content-forge](https://github.com/TD-yios/ai-content-forge) | 10 | 一条命令部署的 GEO / SEO 内容系统，按关键词生成文章，并分发到 20 多个内容平台，也可发到自建站。 |
