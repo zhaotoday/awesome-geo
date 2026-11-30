@@ -9,6 +9,7 @@
 | [GEO 内容生产与分发指南](GEO内容生产与分发指南/README.md) | | 说明用 AI 批量生成再软件分发为什么失效，以及选词、素材、生产和分发该怎么改。 |
 | [针对 Google 搜索中的生成式 AI 功能优化网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn) | | Google 官方说明，讲如何让网站内容有机会出现在 AI 摘要、AI 模式等生成式搜索结果中。 |
 | [AI搜索入门手册](https://xiaobai.academy/free-ai-search-ebook/) | | 小白新势学院的免费手册，讲 GEO，以及如何让 ChatGPT 等 AI 搜索提到品牌。 |
+| [yao-open-prompts](https://github.com/yaojingang/yao-open-prompts) | 2997 | 《姚金刚提示词合集》的开源版本，整理 135 个中英双语提示词，覆盖提示词工程、工作、学习、内容和营销，并包含 GEO 文章改造与营销模板。 |
 | [GEOLab](https://github.com/yaojingang/GEOLab) | 812 | GEO 研究资料仓库，整理论文、数据集、实验报告和白皮书，包含国内 AI 引用数据。 |
 | [cn-geo-citation-dataset](https://github.com/WENDAOstudy/cn-geo-citation-dataset) | 177 | 中文生成式搜索的结构化引用语料，约 21.4 万条记录、12 个平台端口，按提问意图、行业和时间敏感度等维度整理成 JSONL。 |
 | [AI-SEO-GEO-Guide](https://github.com/Oden-a11y/AI-SEO-GEO-Guide) | 35 | 开源知识库，说明 AI 如何改变 SEO，以及生成式搜索下的 GEO 概念、策略和内容优化。 |
@@ -17,10 +18,12 @@
 | [cn-seo-geo-atlas](https://github.com/LLM-X-Factorer/cn-seo-geo-atlas) | 0 | 中文互联网 SEO 与 GEO 技术调研图谱，整理跨平台技术卡和可核验的研究判断。 |
 | [GEO 教程中心](https://www.georankhub.com/tutorial) | | GEORankHub 的教程汇总，覆盖 GEO 认知、AI 原理、内容优化、页面技术、策略执行、评估治理与案例。 |
 | [GEO 白皮书](https://yaojingang.feishu.cn/docx/Jv85dXAeZoKJ7exJi4Yc4Edrnhf) | | AI 搜索营销科普文档，说明生成式引擎优化如何让品牌被 AI 理解、引用和推荐。 |
+| [GEO AI 搜索优化](https://rcnwbj40oz1l.feishu.cn/wiki/WApBwGPMjiKYTOkty38cJiA9nne) | | GEO 与 AI 搜索优化资料，讲如何打通 AI 自然流里的品牌获客闭环。 |
 | [GEO 红皮书](https://yaojingang.feishu.cn/wiki/Otqtw0HFbiNeCMkjKalcFkoJnpf) | | 生成式引擎优化的伦理边界、作弊风险与治理手册。 |
 | [GEO 蓝皮书](https://yaojingang.feishu.cn/wiki/MwkiwPDqCiHGwVk2uOtcNUlrnnf) | | 企业与 GEO 服务商合作评估指南，覆盖立项、基线、比选、合同和验收。 |
 | [GEO 提示词合集](https://yaojingang.feishu.cn/wiki/YbMLwkChmiktbskRoHZcFixBnxb) | | GEO 书籍配套提示词，可按主题直接调用、改写和延伸。 |
 | [姚金刚提示词合集](https://yaojingang.feishu.cn/docx/ER4rdSlvcofCtQxttSac2Xc4nGd) | | 长期维护的提示词资料，覆盖写作、分析、整理和工作流等可复用提示词。 |
+| [姚金刚认知随笔](https://jiahejiaoyu.feishu.cn/docx/YHOHd1TLyom6KDxQY8Ac8m4hngf) | | 持续更新的认知、工作与 AI 使用随笔，记录判断、体会和方法论。 |
 | [摸鱼知识库](https://hcn1icjty5uk.feishu.cn/wiki/Mw4aw6JdzigmyZklO1lcGROFnlE) | | 咸鱼哥整理的免费资料库，目录包含获客引流、GEO 优化、工具和私域运营。 |
 | [SEO还没死，GEO之战已经开始](https://juejin.cn/post/7547051639740743721) | | 说明传统 SEO 仍在，生成式搜索已经开始改写品牌被看见的方式。 |
 | [关于GEO，看这一篇就够了](https://www.uweb.net.cn/zhishiku/jingyanfenxiang/26569.html) | | 优网知识库的 GEO 介绍。 |
@@ -117,6 +120,7 @@
 | [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4332 | 面向 AI Agent 的 SEO、GEO 与营销技能插件，其中 GEO / AEO 技能改善内容在 ChatGPT、Perplexity、Gemini 等 AI 搜索中的引用和可见度。 |
 | [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3212 | 营销 Agent Skills 合集，覆盖叙事、SEO / GEO、社媒、邮件、投放、达人和发布。 |
 | [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) | 1408 | 开源 GEO / AEO 审计引擎，评估 ChatGPT、Perplexity、Gemini、Claude 和 Google AI Overviews 能否抓取、理解并引用网站。 |
+| [yao-open-skills](https://github.com/yaojingang/yao-open-skills) | 1333 | 公开 Skill 合集，把研究、决策、商业分析、教程和文档生成整理成可复用的 AI 工作流资产。 |
 | [yao-geo-skills](https://github.com/yaojingang/yao-geo-skills) | 938 | GEO 工作流 Skill 合集，覆盖战略诊断、页面技术、内容生产、知识资产、监测归因和拓词。 |
 | [unifapi-agent/agents](https://github.com/unifapi-agent/agents) | 624 | 开源营销代理插件，覆盖 SEO 审计、GEO 可见度、本地 SEO、社媒聆听和竞品情报。 |
 | [Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master) | 604 | 零依赖的 SEO / GEO 审计 CLI 与 Agent Skill，检查 robots、站点地图、规范链接、结构化数据和 AI 爬虫并给出修复。 |
@@ -133,6 +137,7 @@
 | [HeiGe-GEO-SEO](https://github.com/HeiGeAi/HeiGe-GEO-SEO) | 109 | 中国市场优先的 GEO + SEO 内容优化系统，兼容 Claude Code、Codex、OpenClaw、Hermes 等工具。 |
 | [Wattter_openSkills](https://github.com/WaterDJiang/Wattter_openSkills) | 94 | 通用 Agent Skills 合集，其中包含 SEO / GEO 内容撰写、多平台 GEO 发布与自动发文技能。 |
 | [seo-geo-content-engine](https://github.com/dageno-agents/seo-geo-content-engine) | 64 | SEO / GEO 内容工作流 Skill，覆盖关键词研究、搜索结果分析、内容创作、元数据及 FAQ 结构化输出。 |
+| [content-repurposing-skills](https://github.com/JeffLi1993/content-repurposing-skills) | 58 | 把长文博客改写成社交媒体帖子的可复用 Agent Skill。 |
 | [ai-seo-audit](https://github.com/context-dot-dev/ai-seo-audit) | 47 | 免费的 AI SEO / GEO 站点审计工具。 |
 | [geo-audit-skill](https://github.com/zilisrikle/geo-audit-skill) | 36 | 面向 ChatGPT、Perplexity 和 Google AI Overviews 的可引用性审计技能，包含多角色代理和零依赖脚本。 |
 | [seo-geo-skills](https://github.com/iklynow-hue/seo-geo-skills) | 28 | 供 Codex 与 Claude Code 使用的 SEO / GEO 站点审计技能，支持限量爬取、按模板抽样，并用 Lighthouse 或 PageSpeed 生成双语 HTML 报告。 |
@@ -153,7 +158,13 @@
 | [awesome-seo](https://github.com/i365dev/awesome-seo) | 2881 | SEO、GEO 与 AI 搜索资源精选，覆盖技术 SEO、智能体可发现性、分析与流量变现。 |
 | [awesome-generative-engine-optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) | 543 | GEO 资料合集，汇总生成式引擎优化的指南、工具和研究，用来提高品牌在 AI 搜索中的可见度。 |
 | [luka2chat/awesome-geo](https://github.com/luka2chat/awesome-geo) | 133 | GEO 资源清单，汇总面向 AI 搜索的内容优化资料、工具与相关资源。 |
-| [awesome-seo-geo-skills](https://github.com/UnderleveledBuilder/awesome-seo-geo-skills) | 59 | SEO 与 GEO 技能包精选，覆盖关键词、内容、技术审计，以及让主流 AI 搜索引用内容的技能。 |
+| [awesome-seo-geo-skills](https://github.com/UnderleveledBuilder/awesome-seo-geo-skills) | 62 | SEO 与 GEO 技能包精选，覆盖关键词、内容、技术审计，以及让主流 AI 搜索引用内容的技能。 |
 | [awesome-geo-cn](https://github.com/LLM-X-Factorer/awesome-geo-cn) | 48 | 中文 GEO 资源列表，覆盖豆包、元宝、千问、文心、Kimi、DeepSeek 等中文 AI 搜索生态。 |
 | [tentenco/awesome-geo](https://github.com/tentenco/awesome-geo) | 35 | GEO 与 AI SEO 资料合集，汇总让品牌被 ChatGPT、Gemini 等 AI 发现的方法与资源。 |
 | [GEO-Resources](https://github.com/zhouzhupianbei/GEO-Resources) | 7 | GEO 资料库，汇总大模型搜索优化相关资料。 |
+
+## GitHub 主页
+
+| 名&#8288;称&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp; | 说明 |
+| :--- | :--- |
+| [姚金刚](https://github.com/yaojingang) | AI 营销、GEO、AI 教育与 Agent Skills 的 GitHub 主页，汇总开源项目、可复用技能和公开方法论。 |
