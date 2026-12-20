@@ -70,7 +70,7 @@
 | [geolook](https://github.com/aigclink/geolook) | 835 | 开源端到端 GEO 实现，覆盖现状分析、诊断、策略、工单、执行与验证。 |
 | [GEORank](https://github.com/yaojingang/GEORank) | 549 | 开源 GEO 排名与生成式引擎优化平台。 |
 | [deepseek-geo](https://github.com/DeepSeekGEO/deepseek-geo) | 132 | 超算 GEO 品牌监控与优化管理平台，覆盖 AI 搜索曝光监测、违规检测、内容生成和多平台发布。 |
-| [geo-console](https://github.com/honestTai/geo-console) | 41 | 可自托管的 GEO 工作台，用 DeepSeek、Kimi、豆包、千问、元宝的搜索 API 采样并留存回答，再做官网审计、内容修订和同条件复测。 |
+| [geo-console](https://github.com/honestTai/geo-console) | 44 | 可自托管的 GEO 工作台，支持零第三方 API Key 的本地 MCP 浏览器采样、原文与引用留证、官网审计、内容修订和人工审批，并可按固定条件复测。 |
 | [gitgeo](https://github.com/xxxbozzz/gitgeo) | 34 | 面向个人 GEO 推广的工作流引擎，整合内容生成、质量检查、多平台发布与 AI 可见性探测。 |
 | [geo-saa](https://github.com/wch887292/geo-saa) | 6 | 全域 GEO 平台，覆盖品牌诊断、知识库、AI 内容创作、多渠道分发和数据监测。 |
 | [Auto_GEO](https://github.com/aAAaqwq/Auto_GEO) | 5 | GEO 自动化平台，覆盖文章生成、40 多个平台发布，以及豆包、千问、DeepSeek 等 AI 搜索的收录检测与报表。 |
