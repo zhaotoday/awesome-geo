@@ -41,6 +41,7 @@
 | [GEOloop 商业白皮书](https://geoloopos.com/whitepaper/) | GEOloopOS 的 AI 可见度闭环方法论，涵盖实体认知、可见度评分与持续优化实验。 |
 | [超算 GEO](https://chaosuangeo.com/) | AI 搜索品牌增长平台，覆盖品牌检测、多平台对比、知识库、内容创作与媒体发布。 |
 | [GEORankHub](https://www.georankhub.com/) | 独立第三方 GEO 研究平台，提供诊断、问答、方案、拓词，以及论文、Skill 和教程入口。 |
+| [OtterlyAI](https://otterly.ai/) | AI 搜索可见度监测与 GEO 优化平台，追踪品牌在 ChatGPT、Google AI Overviews / AI Mode、Perplexity、Gemini、Claude 等引擎中的提及和引用，并提供竞争对照、提示词研究、内容审计、优化建议及 API / MCP 接入。 |
 
 ## GEO 服务
 
