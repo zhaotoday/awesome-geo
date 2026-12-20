@@ -120,6 +120,7 @@
 | [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3212 | 营销 Agent Skills 合集，覆盖叙事、SEO / GEO、社媒、邮件、投放、达人和发布。 |
 | [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) | 1408 | 开源 GEO / AEO 审计引擎，评估 ChatGPT、Perplexity、Gemini、Claude 和 Google AI Overviews 能否抓取、理解并引用网站。 |
 | [yao-open-skills](https://github.com/yaojingang/yao-open-skills) | 1333 | 公开 Skill 合集，把研究、决策、商业分析、教程和文档生成整理成可复用的 AI 工作流资产。 |
+| [digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) | 1041 | 面向品牌、代理商和企业团队的 AI 数字营销操作系统，提供 164 个 Skills 与 24 个专职 Agent，覆盖战略、SEO / AEO / GEO、广告、内容、CRM 和分析，并支持多品牌管理与人工审批。 |
 | [yao-geo-skills](https://github.com/yaojingang/yao-geo-skills) | 938 | GEO 工作流 Skill 合集，覆盖战略诊断、页面技术、内容生产、知识资产、监测归因和拓词。 |
 | [unifapi-agent/agents](https://github.com/unifapi-agent/agents) | 624 | 开源营销代理插件，覆盖 SEO 审计、GEO 可见度、本地 SEO、社媒聆听和竞品情报。 |
 | [Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master) | 604 | 零依赖的 SEO / GEO 审计 CLI 与 Agent Skill，检查 robots、站点地图、规范链接、结构化数据和 AI 爬虫并给出修复。 |
