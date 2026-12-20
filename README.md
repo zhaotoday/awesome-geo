@@ -128,7 +128,7 @@
 | [geo-doctor](https://github.com/Fangx-AI/geo-doctor) | 301 | 中英双语 GEO 助手 Skill，覆盖品牌问诊、可见度检查、事实资料整理、内容优化与复查。 |
 | [seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | 259 | SEO / GEO Agent Skills 指引仓库，现行技能位于 aaron-marketing-skills，本仓库保留 v9.9.12 独立技能线。 |
 | [GEO-Content-Optimizer-Skill](https://github.com/liangdabiao/GEO-Content-Optimizer-Skill) | 245 | GEO 技能套件，提供单页体检、全流程引导和长期运营工作流。 |
-| [eGEOagents](https://github.com/mverab/eGEOagents) | 223 | 开源 GEO / AEO 工具包，用 CLI、Claude Code 和 MCP 优化内容在 ChatGPT、Perplexity、Gemini、Claude 中的可见度。 |
+| [eGEOagents](https://github.com/mverab/eGEOagents) | 224 | 开源 GEO / AEO 工具包，提供 CLI、Claude Code Skills 与 MCP，支持页面审计、竞争分析、内容优化和 JSON-LD Schema 生成。 |
 | [seo-skills](https://github.com/seranking/seo-skills) | 218 | 配合 SE Ranking MCP 的 Claude SEO 技能，覆盖内容简报、AI 搜索声量、站点审计、外链缺口和 GEO。 |
 | [GEOHub](https://github.com/yaojingang/GEOHub) | 171 | GEO 优先的 Agent Skill 集，覆盖发现、诊断、内容、测量和策略，并带有可共用的 SEO 基础。 |
 | [google-ai-search-optimization](https://github.com/deepakness/google-ai-search-optimization) | 145 | 依据 Google 对 AI Overviews、AI Mode 的搜索指南整理的非官方 Agent Skill，并包含 SEO 审计。 |
