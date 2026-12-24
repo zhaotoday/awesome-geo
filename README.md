@@ -58,6 +58,7 @@
 | [麦豆 GEO](https://maidouai.com/) | 免费 GEO 监测与优化平台，监测豆包、DeepSeek、千问、元宝、文心中的品牌可见度、情感和竞品，并给出优化建议。 |
 | [Varn](https://varn.co.uk/services/generative-engine-optimisation-geo-agency/) | GEO 与 SEO 服务机构，帮助品牌提高在 Google AI Overviews、AI Mode 和 ChatGPT 等 AI 搜索中的可见度。 |
 | [GEO 工作台](https://geo.zjgeotech.com/login) | 登录后可做品牌与官网诊断、排名和竞品透视、口碑与引用分析，以及文章创作和网站媒体、自媒体发布。 |
+| [即推 GEO](https://www.jituigeo.cn/) | AI Agent 驱动的 GEO 优化与监测平台，覆盖豆包、DeepSeek、文心一言等引擎的品牌监测、知识库管理、内容生成与多平台自动分发，支持按量计费。 |
 
 ## 开源
 
@@ -74,6 +75,7 @@
 | [gitgeo](https://github.com/xxxbozzz/gitgeo) | 36 | 面向个人 GEO 推广的工作流引擎，整合内容生成、质量检查、多平台发布与 AI 可见性探测。 |
 | [geo-saa](https://github.com/wch887292/geo-saa) | 9 | 全域 GEO 平台，覆盖品牌诊断、知识库、AI 内容创作、多渠道分发和数据监测。 |
 | [Auto_GEO](https://github.com/aAAaqwq/Auto_GEO) | 5 | GEO 自动化平台，覆盖文章生成、40 多个平台发布，以及豆包、千问、DeepSeek 等 AI 搜索的收录检测与报表。 |
+| [AI-Agent-GEO-JiTuiGEO](https://github.com/oscarperez199773-design/AI-Agent-GEO-JiTuiGEO) | 4 | 开源 Python GEO 官网审计 CLI（检测 SSR、AI 爬虫 robots.txt、llms.txt、JSON-LD 与 FAQ 结构），并附多 Agent 闭环架构文档。 |
 | [geokit](https://github.com/WilstonZhou/geokit) | 2 | 面向中文市场的开源 SEO / GEO 系统，覆盖搜索引擎采集、GEO 评分、AI 可见性、llms.txt 与 MCP。 |
 
 ### AI 可见度监测与流量分析
